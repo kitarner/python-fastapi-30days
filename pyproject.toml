@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "python-fastapi-30days"
+version = "0.1.0"
+description = "30-day Python + FastAPI learning roadmap"
+authors = ["Senior Java Dev <you@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.115.0"
+uvicorn = { extras = ["standard"], version = "^0.32.0" }
+sqlmodel = "^0.0.22"
+pydantic = "^2.8.2"
+pytest = "^8.3.2"
+httpx = "^0.27.0"
+python-dotenv = "^1.0.1"
+black = "^24.4.2"
+flake8 = "^7.1.0"
+mypy = "^1.11.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
